@@ -1,0 +1,939 @@
+{
+ "datasets": [
+  {
+   "bands": true,
+   "files": {
+    "augments.json": {
+     "sha256": "3d412dc4a3420432ff28c3439193f2c2f940b398ce5f08970ebfe3412b5da421",
+     "size": 14908
+    },
+    "bands/casual/hero_augments.json": {
+     "sha256": "a7c58f7f4ae378f4cb3b54f62c7c98e6ac831daf1f60ae623eecd7398a81c1b8",
+     "size": 2457105
+    },
+    "bands/casual/hero_spells.json": {
+     "sha256": "f4d73e4cdd5c747ec084b136d9907081f71128c37a05475322874ea93773a2ac",
+     "size": 440551
+    },
+    "bands/casual/heroes.json": {
+     "sha256": "29c5e827713a282176dc5ea8d56519d5601c3fef1d8e4298ee924314da818ab6",
+     "size": 32110
+    },
+    "bands/high/hero_augments.json": {
+     "sha256": "e0a5c6f3252981e33f4604098b37c469e3c540513c703df2c2b62eeb7defde59",
+     "size": 2334329
+    },
+    "bands/high/hero_spells.json": {
+     "sha256": "684bf6e81052926b180bb71df955702123ef30787c2cac6f3a7f461943e08633",
+     "size": 276591
+    },
+    "bands/high/heroes.json": {
+     "sha256": "333fdc4e9bcfa57bac332dd1e1c6e4373533948ce49a9dcdc18bad0f5e9ca28d",
+     "size": 31863
+    },
+    "bands/mid/hero_augments.json": {
+     "sha256": "6453e3267a81037da725896d8383d68e8b5cb532200362fe822559ebedc069e4",
+     "size": 2433092
+    },
+    "bands/mid/hero_spells.json": {
+     "sha256": "f3a6fa3da70d254b45e4d1ca9cc5b6ec6e28409d697d692f607fae74f6c7f8fc",
+     "size": 385485
+    },
+    "bands/mid/heroes.json": {
+     "sha256": "35a67bdfe00d7d08f4ec176b12e956f0000b1ee28e9678195ee0a029280e0908",
+     "size": 32075
+    },
+    "bands/top/hero_augments.json": {
+     "sha256": "e0a5c6f3252981e33f4604098b37c469e3c540513c703df2c2b62eeb7defde59",
+     "size": 2334329
+    },
+    "bands/top/hero_spells.json": {
+     "sha256": "684bf6e81052926b180bb71df955702123ef30787c2cac6f3a7f461943e08633",
+     "size": 276591
+    },
+    "bands/top/heroes.json": {
+     "sha256": "333fdc4e9bcfa57bac332dd1e1c6e4373533948ce49a9dcdc18bad0f5e9ca28d",
+     "size": 31863
+    },
+    "core_builds.json": {
+     "sha256": "2df35d156fa9e807b850b0763e85eec50056cb155091a99a830a4290df3b98b1",
+     "size": 94457
+    },
+    "equipment_heroes.json": {
+     "sha256": "a9241dedf5379c25b89ffbf7511d03b1126324aef608fa4a5004347886170da8",
+     "size": 16888
+    },
+    "equipment_recommendation_heroes.json": {
+     "sha256": "769b93ada3516b67af76c1534b6309f91733b4f13831af42f3b196978414c614",
+     "size": 16808
+    },
+    "hero_augment_items.json": {
+     "sha256": "8f42c9f93bb9cb442f60bb35ebccec45b370e199d6ddc160f40d7ee8dd4ab404",
+     "size": 155099
+    },
+    "hero_augments.json": {
+     "sha256": "2a94fa743cc16357f8102c96ea1bf6b533e252df3e569bbcdf82ccbb6fe60399",
+     "size": 2527868
+    },
+    "hero_item_holdings.json": {
+     "sha256": "cfbefc6c47d29272c493321db75c1bc199dabba6fb9b808f7797a0eae9b182b9",
+     "size": 3263883
+    },
+    "hero_item_recommendations.json": {
+     "sha256": "b05cae496fe9364fa0bdd06243581cc0c239daeaab85bfe71f7e918111dac245",
+     "size": 1810660
+    },
+    "hero_items.json": {
+     "sha256": "b05cae496fe9364fa0bdd06243581cc0c239daeaab85bfe71f7e918111dac245",
+     "size": 1810660
+    },
+    "hero_items_raw.json": {
+     "sha256": "0a6a6406204ad4fe5147320882e55a1f5fd08ce42bb0bbced64ab149a1493ed8",
+     "size": 1925663
+    },
+    "hero_spells.json": {
+     "sha256": "d17207eb2918ad260ebb513f5368f88d0150491a51065336d3b0891a7dda742b",
+     "size": 458518
+    },
+    "heroes.json": {
+     "sha256": "9a10009fa20c87759c09d518c7483482bf8332ce9e78b88f6072e6fb5204da7d",
+     "size": 32255
+    },
+    "item_metadata.json": {
+     "sha256": "fabb404c1cf2dfffe0f61c78b98f48be1924bd1bfdabf5fb7a7d1d0dc7f93795",
+     "size": 69831
+    },
+    "meta.json": {
+     "sha256": "886ad573b10c50abab048f564c305284bfc5f9d1cbee393b6b6f8225ad74f5e9",
+     "size": 10017
+    }
+   },
+   "label": "16.23 版本 · 常规",
+   "matches": 35856464,
+   "matches_detail": {
+    "collected": 37939162,
+    "excluded": 2082698,
+    "valid": 35856464,
+    "validity_rule": "对局时长240至14400秒、截止前正常结束（GameComplete）、非私人对局；10名不同真人、无电脑、两队各5人且队内胜负一致，共5胜5负；数据不全的对局不计"
+   },
+   "mode": "normal",
+   "mode_label": "常规",
+   "mode_rule": "常规规则。",
+   "notes": [
+    "统计 16.23 热修后的构建 16.23.840.6595，另有 35 局为旧构建 16.23.839.6851。对局北京时间 11 月 24 日 17:00 起开局，12 月 1 日 18:00 前结束。",
+    "英雄、海克斯和召唤师技能的胜率提供全体和娱乐、中分、前 5% 三档（按 11 月 29 日 15:00 的评分回溯分段）；常出装备和命运之武器只提供全体统计。",
+    "三件套优先取前 5% 玩家的路线，前 5% 没有达标路线的英雄用全体；部分英雄的路线经复核后指定。佛耶戈的三件套取自外部统计，局数为按其拿取率估算。",
+    "普通装备与三件套排除装备升级、合成、任务奖励、赠装及装甲冲击、亮出你的剑等强化的干扰。",
+    "会改变出装的英雄专属干扰另行排除（只用于三件套和命运之武器）：卢锡安的珠光护手、珠光手镯、易损、大腕；德莱文、凯特琳的珠光护手、珠光手镯；卡莎的虚幻武器、小蜜蜂！！！；提莫的虚幻武器；特朗德尔的地形专家（只用于命运之武器）；嘉文四世的坦克引擎；布兰德的冰寒；杰斯的珠光护手。",
+    "命运之武器取首件传说装备参考。从至少 1,000 局且占该流派持有者至少 2% 的装备中，每位英雄列出最多三件，显示胜率及与该英雄总体胜率之差。",
+    "海克斯稀有度与 16.23 游戏资料核对一致。"
+   ],
+   "patch": "16.23",
+   "path": "patches/16.23/normal",
+   "regions": [
+    "联盟三区",
+    "联盟二区",
+    "艾欧尼亚",
+    "黑色玫瑰",
+    "联盟一区",
+    "联盟四区",
+    "联盟五区"
+   ],
+   "schema_version": 1,
+   "seq": 24,
+   "snapshot_at": "2026-12-01T18:00:00+08:00",
+   "window": {
+    "end_exclusive": "2026-12-01T18:00:00+08:00",
+    "periods": null,
+    "start": "2026-11-24T17:00:00.004+08:00",
+    "time_field": "北京时间，以开局及结束时间限定。"
+   }
+  },
+  {
+   "bands": false,
+   "files": {
+    "augments.json": {
+     "sha256": "3d412dc4a3420432ff28c3439193f2c2f940b398ce5f08970ebfe3412b5da421",
+     "size": 14908
+    },
+    "core_builds.json": {
+     "sha256": "f1ad44af251d241518ae7c768bea6efabfb19b8834b7e958e30e07eea37679b3",
+     "size": 95427
+    },
+    "equipment_heroes.json": {
+     "sha256": "41047fcdfcf2f4a820bb871d44ee28c1db89fbfeb28b7a278be5d81df1447a40",
+     "size": 16526
+    },
+    "equipment_recommendation_heroes.json": {
+     "sha256": "78409e98288b90d0b3c810210bf667e6ebd0c236003b9e09d3aae4aed0e72172",
+     "size": 16462
+    },
+    "hero_augment_items.json": {
+     "sha256": "13735aee03f3d5a668139fe00c2faed1c92af93400a99bbc9aecb71c4b4a6ab1",
+     "size": 135857
+    },
+    "hero_augments.json": {
+     "sha256": "20efa90d75db1d4244b66c7357100227550644b7ac44fbad4e18f65e9b0f9a02",
+     "size": 2370386
+    },
+    "hero_item_holdings.json": {
+     "sha256": "7bd3872f5f280500deeed7aee7c19e516238b7fb7d5578eaa60943475a0d8c05",
+     "size": 3013044
+    },
+    "hero_item_recommendations.json": {
+     "sha256": "e8160697a3a8019b5e807ea0c831c538e7601be7aff1303adb0f334665cab071",
+     "size": 1645112
+    },
+    "hero_items.json": {
+     "sha256": "e8160697a3a8019b5e807ea0c831c538e7601be7aff1303adb0f334665cab071",
+     "size": 1645112
+    },
+    "hero_items_raw.json": {
+     "sha256": "1a73772bd2d7d53831d4caa0b6eeea3ac7a8633c9348570e85c47a8718dac2af",
+     "size": 1772885
+    },
+    "hero_spells.json": {
+     "sha256": "af58aba1b0bae8436a1f626108df7fd23a6cc0c46b9dd926110b93b53d3ede27",
+     "size": 382877
+    },
+    "heroes.json": {
+     "sha256": "c3f1276d408f80659d9351e6c36836eea73c1260a06ae1af9ce7056e5ac674b1",
+     "size": 31889
+    },
+    "item_metadata.json": {
+     "sha256": "fabb404c1cf2dfffe0f61c78b98f48be1924bd1bfdabf5fb7a7d1d0dc7f93795",
+     "size": 69831
+    },
+    "meta.json": {
+     "sha256": "739235012eda79364afb5989c66cbcb73ea0256ed75e8f9ff2add24ddedd89aa",
+     "size": 6671
+    }
+   },
+   "label": "16.23 版本 · 活动：首次必棱彩",
+   "matches": 3595006,
+   "matches_detail": {
+    "collected": 4205795,
+    "excluded": 610789,
+    "valid": 3595006,
+    "validity_rule": "对局时长240至14400秒、截止前正常结束（GameComplete）、非私人对局；10名不同真人、无电脑、两队各5人且队内胜负一致，共5胜5负；数据不全的对局不计"
+   },
+   "mode": "first-prismatic",
+   "mode_label": "活动：首次必棱彩",
+   "mode_rule": "活动期间，每局第一次海克斯三选一必定是棱彩（【命令行】乐队在场时不生效）。",
+   "notes": [
+    "活动时间2026-11-20 17:00至11-23 10:00（北京时间）；本包截至快照时间，活动还没结束。",
+    "只计首次必棱彩生效的对局：10名玩家中至少9人第一次选择的海克斯是棱彩。五杀乐队对局按第一次实际选择计（跳过乐队格）；【命令行】乐队在场时活动不生效，这类对局不满足上一条的不计。",
+    "本期只有全体数据，不分段（样本不够分段）。",
+    "命运之武器与16.23常规数据（seq20）相同：沿用16.22版本统计（截至2026-11-17 18:00），并去掉育恩塔尔荒野箭。",
+    "三件套与16.23常规数据（seq20）相同（沿用16.22版本）。",
+    "普通装备与三件套排除本人持有装备升级、合成、任务奖励、赠装及装甲冲击强化的人次；排除清单见equipment。",
+    "命运之武器保留目标持有者，装备统计排除共存装备干扰；total保留全部持有者，eligible_total为排除后的分母。",
+    "海克斯稀有度与冻结游戏数据逐个核对一致。"
+   ],
+   "patch": "16.23",
+   "path": "patches/16.23/first-prismatic",
+   "regions": [
+    "联盟三区",
+    "联盟二区",
+    "艾欧尼亚",
+    "黑色玫瑰",
+    "联盟一区",
+    "联盟四区",
+    "联盟五区"
+   ],
+   "schema_version": 1,
+   "seq": 21,
+   "snapshot_at": "2026-11-21T08:00:00+08:00",
+   "window": {
+    "end_exclusive": "2026-11-21T08:00:00+08:00",
+    "periods": null,
+    "start": "2026-11-20T17:30:00.006+08:00",
+    "time_field": "2026-11-20 17:30起开局，至截止时间前结束的对局（北京时间）；活动11-20 17:00开始，前30分钟不计"
+   }
+  },
+  {
+   "bands": true,
+   "files": {
+    "augments.json": {
+     "sha256": "8d0f51c9e6db9bd72f7c7eba9f6a120d454c8a36b9b63dfc071ef79584e92cc1",
+     "size": 14147
+    },
+    "bands/casual/hero_augments.json": {
+     "sha256": "8f7855cf49eda333bfa8c5b0a7958edbc62c9b5e04786d7cea9aa929ba4e09b1",
+     "size": 2255743
+    },
+    "bands/casual/hero_spells.json": {
+     "sha256": "a871a9899864620a380fbd14ef49b07c7a85f5a212520537309ed01ffe0a63be",
+     "size": 456518
+    },
+    "bands/casual/heroes.json": {
+     "sha256": "8b46ad64854baab1cb8fd2f6fc853d5968813313be4b530313f82115be326ab3",
+     "size": 32199
+    },
+    "bands/high/core_builds.json": {
+     "sha256": "d9b70dacbd66e4f82f014a4119b01d17b06a9b50537b81b1810cbdfe5fc21a9d",
+     "size": 90421
+    },
+    "bands/high/equipment_heroes.json": {
+     "sha256": "14161702169b26aee4a4aab949a179bde792e75162e2d9a1dd30ddd66b7eeca1",
+     "size": 16575
+    },
+    "bands/high/equipment_recommendation_heroes.json": {
+     "sha256": "fb3bafcba32e9196e8aa34581dc853493b3af2eda74dedbe41d5d8fa1b242d0e",
+     "size": 16513
+    },
+    "bands/high/hero_augment_items.json": {
+     "sha256": "6218a2e652569a56925f7222c4bb925a42ecbf51370d3732603fdddbe3717a3a",
+     "size": 122526
+    },
+    "bands/high/hero_augments.json": {
+     "sha256": "452caedff0b5a1db7822758df12a77948742e32c6c1877f77c1c9eede27c4200",
+     "size": 2207767
+    },
+    "bands/high/hero_item_holdings.json": {
+     "sha256": "a3702f17276ccf282d878ea617e30542c03078f72e9ed3ad5a9c371fcb9ee804",
+     "size": 2999411
+    },
+    "bands/high/hero_item_recommendations.json": {
+     "sha256": "97b6e15efa6e09c4de727163b5762291cae761d5139579eb6f965f3b4c17c5e0",
+     "size": 1607675
+    },
+    "bands/high/hero_items.json": {
+     "sha256": "97b6e15efa6e09c4de727163b5762291cae761d5139579eb6f965f3b4c17c5e0",
+     "size": 1607675
+    },
+    "bands/high/hero_items_raw.json": {
+     "sha256": "187223c97a77b94bc769e0bd9db9197d0d83574c6b44af72bf3e58a334d0e01a",
+     "size": 1744463
+    },
+    "bands/high/hero_spells.json": {
+     "sha256": "81a1af42f69a263a4bad6ff12534b407c10c036979e1451337c859b7f9d1162b",
+     "size": 303806
+    },
+    "bands/high/heroes.json": {
+     "sha256": "9be5a8b20bb6df1950a41530a5e162f3b024deda87a8ca5338f2633667b4cad7",
+     "size": 31944
+    },
+    "bands/mid/hero_augments.json": {
+     "sha256": "13596285a7f023958b391b0cb5a12168222165298034431be8f0ea761b21e29b",
+     "size": 2249268
+    },
+    "bands/mid/hero_spells.json": {
+     "sha256": "7e0c257934a0d5f18eedbd0188982880e8cdef43516dcb7b04255d199dc0e8fa",
+     "size": 409841
+    },
+    "bands/mid/heroes.json": {
+     "sha256": "5bd6cc59ec3bd9a2abfb6681371f6a438219969b4beef5e3b9d57d56cea980f8",
+     "size": 32165
+    },
+    "bands/top/core_builds.json": {
+     "sha256": "d9b70dacbd66e4f82f014a4119b01d17b06a9b50537b81b1810cbdfe5fc21a9d",
+     "size": 90421
+    },
+    "bands/top/equipment_heroes.json": {
+     "sha256": "14161702169b26aee4a4aab949a179bde792e75162e2d9a1dd30ddd66b7eeca1",
+     "size": 16575
+    },
+    "bands/top/equipment_recommendation_heroes.json": {
+     "sha256": "fb3bafcba32e9196e8aa34581dc853493b3af2eda74dedbe41d5d8fa1b242d0e",
+     "size": 16513
+    },
+    "bands/top/hero_augment_items.json": {
+     "sha256": "6218a2e652569a56925f7222c4bb925a42ecbf51370d3732603fdddbe3717a3a",
+     "size": 122526
+    },
+    "bands/top/hero_augments.json": {
+     "sha256": "452caedff0b5a1db7822758df12a77948742e32c6c1877f77c1c9eede27c4200",
+     "size": 2207767
+    },
+    "bands/top/hero_item_holdings.json": {
+     "sha256": "a3702f17276ccf282d878ea617e30542c03078f72e9ed3ad5a9c371fcb9ee804",
+     "size": 2999411
+    },
+    "bands/top/hero_item_recommendations.json": {
+     "sha256": "97b6e15efa6e09c4de727163b5762291cae761d5139579eb6f965f3b4c17c5e0",
+     "size": 1607675
+    },
+    "bands/top/hero_items.json": {
+     "sha256": "97b6e15efa6e09c4de727163b5762291cae761d5139579eb6f965f3b4c17c5e0",
+     "size": 1607675
+    },
+    "bands/top/hero_items_raw.json": {
+     "sha256": "187223c97a77b94bc769e0bd9db9197d0d83574c6b44af72bf3e58a334d0e01a",
+     "size": 1744463
+    },
+    "bands/top/hero_spells.json": {
+     "sha256": "81a1af42f69a263a4bad6ff12534b407c10c036979e1451337c859b7f9d1162b",
+     "size": 303806
+    },
+    "bands/top/heroes.json": {
+     "sha256": "9be5a8b20bb6df1950a41530a5e162f3b024deda87a8ca5338f2633667b4cad7",
+     "size": 31944
+    },
+    "core_builds.json": {
+     "sha256": "f1ad44af251d241518ae7c768bea6efabfb19b8834b7e958e30e07eea37679b3",
+     "size": 95427
+    },
+    "equipment_heroes.json": {
+     "sha256": "30116ed8a5c87e388baef6066cdd9118c4156dc03c0e41b4e2a4c180bd3c0e9b",
+     "size": 16959
+    },
+    "equipment_recommendation_heroes.json": {
+     "sha256": "7fccec96fff51654b15b49b55274fa776fe8017ffda946cd5b20078c7db0b3fe",
+     "size": 16907
+    },
+    "hero_augment_items.json": {
+     "sha256": "44414326f8df457993f8d02fb01f1e281c7cee6431fe9fd35a96e6623daf654f",
+     "size": 135921
+    },
+    "hero_augments.json": {
+     "sha256": "c9863cb7232c38755e219f2ca36abe80e38ea312b7a2a0e70c25cc3477872a7b",
+     "size": 2272981
+    },
+    "hero_item_holdings.json": {
+     "sha256": "9fb32141113607d1ac7241f0455ede5741384788cdc2d13d90e1e09d5ffb545e",
+     "size": 3287309
+    },
+    "hero_item_recommendations.json": {
+     "sha256": "4ab0af92480f6c186ed28bf0168097b57ab698fedfd1e0ab2f97b48447b9c9d3",
+     "size": 1822223
+    },
+    "hero_items.json": {
+     "sha256": "4ab0af92480f6c186ed28bf0168097b57ab698fedfd1e0ab2f97b48447b9c9d3",
+     "size": 1822223
+    },
+    "hero_items_raw.json": {
+     "sha256": "45ccc19df5d5b0922c94831dcef82da8321c9f746f18d6f13fc7046175902f29",
+     "size": 1937020
+    },
+    "hero_spells.json": {
+     "sha256": "e5c694ec401a7c65e2dba837a3eea9836f002e16aa682541b9893a0f97f6ba8f",
+     "size": 466993
+    },
+    "heroes.json": {
+     "sha256": "f03d546de97b9f8513cf6155da505bbcfa9729228ba8424d3f467b81be8e2f48",
+     "size": 32310
+    },
+    "item_metadata.json": {
+     "sha256": "fabb404c1cf2dfffe0f61c78b98f48be1924bd1bfdabf5fb7a7d1d0dc7f93795",
+     "size": 69831
+    },
+    "meta.json": {
+     "sha256": "10629812368c33995c3bf76127e4eed7d53f219dcedd1c33683dbbd36e50274b",
+     "size": 10725
+    }
+   },
+   "label": "16.22 版本 · 常规",
+   "matches": 57823093,
+   "matches_detail": {
+    "collected": 59702691,
+    "excluded": 1879598,
+    "valid": 57823093,
+    "validity_rule": "对局时长240至14400秒、截止前正常结束（GameComplete）、非私人对局；10名不同真人、无电脑、两队各5人且队内胜负一致，共5胜5负；数据不全的对局不计"
+   },
+   "mode": "normal",
+   "mode_label": "常规",
+   "mode_rule": "常规规则。",
+   "notes": [
+    "合并整个16.22版本的全部构建。",
+    "bands/top 与 bands/high 逐字节相同（兼容旧客户端）。",
+    "普通装备与三件套排除本人持有装备升级、合成、任务奖励、赠装及装甲冲击强化的人次；排除清单见equipment。",
+    "命运之武器保留目标持有者，装备统计排除共存装备干扰；total保留全部持有者，eligible_total为排除后的分母。",
+    "海克斯稀有度与冻结游戏数据逐个核对一致。"
+   ],
+   "patch": "16.22",
+   "path": "patches/16.22/normal",
+   "regions": [
+    "联盟三区",
+    "联盟二区",
+    "艾欧尼亚",
+    "黑色玫瑰",
+    "联盟一区",
+    "联盟四区",
+    "联盟五区"
+   ],
+   "schema_version": 1,
+   "snapshot_at": "2026-11-17T18:00:00+08:00",
+   "window": {
+    "end_exclusive": "2026-11-17T18:00:00+08:00",
+    "periods": null,
+    "start": "2026-11-05T04:08:36.135+08:00",
+    "time_field": "16.22首局开局起，至截止时间前结束的对局（北京时间）；包含热修前后全部构建"
+   }
+  },
+  {
+   "bands": true,
+   "files": {
+    "augments.json": {
+     "sha256": "1864f84a246efab8e08e5c8c44a14e89dbd4f6b8ba52a718b394e3021cc96245",
+     "size": 13632
+    },
+    "bands/casual/augments.json": {
+     "sha256": "1864f84a246efab8e08e5c8c44a14e89dbd4f6b8ba52a718b394e3021cc96245",
+     "size": 13632
+    },
+    "bands/casual/hero_augments.json": {
+     "sha256": "9a1491d061a4c6d9687c614b07917c7e77559a9103db4726f3608578160686a5",
+     "size": 2181698
+    },
+    "bands/casual/hero_spells.json": {
+     "sha256": "f3786682fe2462b252b6d69ecc66b76c76793f0224a2a18181dc62d0194f1372",
+     "size": 231331
+    },
+    "bands/casual/heroes.json": {
+     "sha256": "02cff05a4b582b0f7fe9311dfa16e5d6d5363fef6ac759a644a17bd7ba31e8a6",
+     "size": 28179
+    },
+    "bands/high/augments.json": {
+     "sha256": "1864f84a246efab8e08e5c8c44a14e89dbd4f6b8ba52a718b394e3021cc96245",
+     "size": 13632
+    },
+    "bands/high/hero_augments.json": {
+     "sha256": "5d719f75e3b1d6d52c07065fbc35cd747853814196606343ba1c8e4f995789bf",
+     "size": 2132264
+    },
+    "bands/high/hero_spells.json": {
+     "sha256": "00c12607bb93b7f2db285d23e033e095105d418a7fbaa3e1c27bd27ae8f8003c",
+     "size": 147254
+    },
+    "bands/high/heroes.json": {
+     "sha256": "089b36a8983129d35a297dfe16ebf7cd0572e660ee043c4b45aa3359ab8292f1",
+     "size": 27914
+    },
+    "bands/mid/augments.json": {
+     "sha256": "1864f84a246efab8e08e5c8c44a14e89dbd4f6b8ba52a718b394e3021cc96245",
+     "size": 13632
+    },
+    "bands/mid/hero_augments.json": {
+     "sha256": "50617ced944cac843df0d0635be174c45df5fcbdf9f35d9a5bd6aa27aee0966b",
+     "size": 2172445
+    },
+    "bands/mid/hero_spells.json": {
+     "sha256": "16bb7fa3b2e8ff9c44b0b69adc7f7fab016bbc5619c7af49978d06a3afbf5386",
+     "size": 202496
+    },
+    "bands/mid/heroes.json": {
+     "sha256": "1898e076ed61b4f263631a8a37b41a2b51722ace7d1e9aa0f7bbc9583325f9c4",
+     "size": 28134
+    },
+    "bands/top/augments.json": {
+     "sha256": "1864f84a246efab8e08e5c8c44a14e89dbd4f6b8ba52a718b394e3021cc96245",
+     "size": 13632
+    },
+    "bands/top/hero_augments.json": {
+     "sha256": "5d719f75e3b1d6d52c07065fbc35cd747853814196606343ba1c8e4f995789bf",
+     "size": 2132264
+    },
+    "bands/top/hero_spells.json": {
+     "sha256": "00c12607bb93b7f2db285d23e033e095105d418a7fbaa3e1c27bd27ae8f8003c",
+     "size": 147254
+    },
+    "bands/top/heroes.json": {
+     "sha256": "089b36a8983129d35a297dfe16ebf7cd0572e660ee043c4b45aa3359ab8292f1",
+     "size": 27914
+    },
+    "hero_augments.json": {
+     "sha256": "b0e071c727b4629e458f04537547e8f9412bf64fd78e45914f7a7bdea9b6d31f",
+     "size": 2195585
+    },
+    "hero_spells.json": {
+     "sha256": "bcc32ecb0faae96d5cdcbd8bb8afd1efac62082169e1b5bd2ad46d7aff975508",
+     "size": 235317
+    },
+    "heroes.json": {
+     "sha256": "52b23a15d0cb2875adfbdf8889e68286393f4b937d4230378070fb799b4d8727",
+     "size": 28289
+    },
+    "meta.json": {
+     "sha256": "82374fd3783c98731d989dd43ef9818c2a8d3b68d7c25e96e88c5e4a62329160",
+     "size": 7383
+    }
+   },
+   "label": "16.21 版本 · 常规",
+   "matches": 42169050,
+   "matches_detail": {
+    "collected": 43488017,
+    "excluded": 1318967,
+    "valid": 42169050,
+    "validity_rule": "对局时长不少于 4 分钟（240 秒）、10 名玩家齐全且正好 5 胜 5 负、正常结束（GameComplete）；重开、提前解散、数据不全的对局不计"
+   },
+   "mode": "normal",
+   "mode_label": "常规",
+   "mode_rule": "常规规则。",
+   "notes": [
+    "10-26 00:00 起有 12 个海克斯从对局中消失（牙仙子、大师铸就、无尽大杀四方、冰雪爆裂、鲨鱼暴风、濒死悟道、自然即是治愈、电涌力场、鲨鱼诱饵、软弹啪叽抓、灵魄炸弹、轻拍背部），只统计 10-26 00:00 起开局的对局；这 12 个海克斯本期没有数据。",
+    "分段：按各区玩家评分（截至 10-30 00:00）的区内分位划分，娱乐 >36%、中分 5%–36%、前 5% ≤5%；只计本段玩家自己的记录，不是官方段位；没有评分的玩家只进入全体。",
+    "bands/top 和 bands/high 逐字节相同（兼容旧客户端）。",
+    "各区原始样本直接合并。"
+   ],
+   "patch": "16.21",
+   "path": "patches/16.21/normal",
+   "regions": [
+    "联盟三区",
+    "联盟二区",
+    "艾欧尼亚",
+    "黑色玫瑰",
+    "联盟一区",
+    "联盟四区",
+    "联盟五区"
+   ],
+   "schema_version": 1,
+   "seq": 12,
+   "snapshot_at": "2026-11-04T01:54:03.305406+08:00",
+   "window": {
+    "end_exclusive": "2026-11-03T18:00:00+08:00",
+    "periods": null,
+    "start": "2026-10-26T00:00:00+08:00",
+    "time_field": "对局创建时间（北京时间）"
+   }
+  },
+  {
+   "bands": false,
+   "files": {
+    "augments.json": {
+     "sha256": "1e2bad60ab48108c2e8b14ae77c7be0b8c30e08bef418a5f67f6f33fbe69aa6f",
+     "size": 14565
+    },
+    "hero_augments.json": {
+     "sha256": "7aafc8dae79fa850356acc3369c512aea065553eca5c5e76bc45a489f1c30941",
+     "size": 2303161
+    },
+    "hero_spells.json": {
+     "sha256": "7005fbc9d2b097fded5c33f5b31604a5ce50f51e9f87aa68c4b0d42d4389940c",
+     "size": 204058
+    },
+    "heroes.json": {
+     "sha256": "c101701e44585bda7d3f3f6fabd4bd3ec446d217eaac83dd70d9871e72f274f9",
+     "size": 27978
+    },
+    "meta.json": {
+     "sha256": "842e35f3c1892c3e2cfabe7bc77764932e1cf61ca02288b9299efec736042edb",
+     "size": 6561
+    }
+   },
+   "label": "16.21 版本（热更新前）· 常规",
+   "matches": 5141715,
+   "matches_detail": {
+    "collected": 5289394,
+    "excluded": 147679,
+    "valid": 5141715,
+    "validity_rule": "对局时长不少于 4 分钟（240 秒）、10 名玩家齐全且正好 5 胜 5 负、正常结束（GameComplete）；重开、提前解散、数据不全的对局不计"
+   },
+   "mode": "normal",
+   "mode_label": "常规",
+   "mode_rule": "常规规则。",
+   "notes": [
+    "10-24 晚热更新前的数据（海斗 4.0 上线到 10-23），热更新后版本有变化，最新数据见 patches/16.21/normal。",
+    "首版样本使用全体，暂不提供分段统计。",
+    "召唤师技能组合为观察统计，选择倾向与英雄适配可能影响胜率；小样本谨慎参考。",
+    "4个暂无正式服有效持有记录的新海克斯，保留旧测试服过渡统计并单独标注来源；不计入正式服有效对局数。"
+   ],
+   "patch": "16.21",
+   "path": "patches/16.21-prehotfix/normal",
+   "provisional": {
+    "augments": 4,
+    "source": "测试服 16.21.828，10-16 17:35 – 10-21 20:13，29637 局"
+   },
+   "regions": [
+    "联盟二区",
+    "艾欧尼亚",
+    "联盟一区",
+    "联盟三区",
+    "联盟四区",
+    "黑色玫瑰",
+    "联盟五区"
+   ],
+   "schema_version": 1,
+   "snapshot_at": "2026-10-23T11:13:05+08:00",
+   "window": {
+    "end_exclusive": "2026-10-23T11:00:00+08:00",
+    "periods": null,
+    "start": "2026-10-22T04:06:00+08:00",
+    "time_field": "对局创建时间（北京时间）"
+   }
+  },
+  {
+   "bands": true,
+   "files": {
+    "augments.json": {
+     "sha256": "9a0929fd86ff1d225a10e209eb507a0022e7b31eead80749f90d522b316980cd",
+     "size": 15591
+    },
+    "bands/casual/hero_augments.json": {
+     "sha256": "bd367edd938f49db19589573b7b2c35b1af81608fad54b85b13989839b59eb2e",
+     "size": 2372064
+    },
+    "bands/casual/heroes.json": {
+     "sha256": "756c26e62f0a8bcfefc0017fd6a171dfeb91e9c06957a1a80cd90d103cbddac2",
+     "size": 28214
+    },
+    "bands/high/hero_augments.json": {
+     "sha256": "0b051dc6410d30413841d0a92248ca00b388f3eca64bdf8955c048942441c9f7",
+     "size": 2327972
+    },
+    "bands/high/heroes.json": {
+     "sha256": "b46abc763416553675f6246c69f2dc69559567cde02196caa6404aadb3856d83",
+     "size": 27931
+    },
+    "bands/mid/hero_augments.json": {
+     "sha256": "2534fe6db5eb51137ba1e1ffc7c55c479c76a92ae89342847efd2291058795cd",
+     "size": 2363856
+    },
+    "bands/mid/heroes.json": {
+     "sha256": "c96bcb55f2642bd8b973b52ed9f792964d774fd1300af8dc22bd83ac5873d5a0",
+     "size": 28178
+    },
+    "bands/top/hero_augments.json": {
+     "sha256": "0b051dc6410d30413841d0a92248ca00b388f3eca64bdf8955c048942441c9f7",
+     "size": 2327972
+    },
+    "bands/top/heroes.json": {
+     "sha256": "b46abc763416553675f6246c69f2dc69559567cde02196caa6404aadb3856d83",
+     "size": 27931
+    },
+    "hero_augments.json": {
+     "sha256": "24bf7ca9af100584f8bb35e16863a740f93d5504f01cdb6b7021b1a03e45a889",
+     "size": 2383499
+    },
+    "heroes.json": {
+     "sha256": "1e39be7d1a0c1650db8e358c5530fce56ca46a37c1ccc8b36f47c98a20ed18f0",
+     "size": 28332
+    },
+    "meta.json": {
+     "sha256": "f8e6e2566707724c41650bd19bd067969aca3e4b04f64d48e6f1522c17664159",
+     "size": 12623
+    }
+   },
+   "matches": 50570166,
+   "matches_detail": {
+    "collected": 52538428,
+    "excluded": 1968262,
+    "valid": 50570166,
+    "validity_rule": "对局时长不少于 4 分钟（240 秒）、10 名玩家齐全且正好 5 胜 5 负、正常结束（GameComplete）；重开、提前解散、数据不全的对局不计"
+   },
+   "mode": "normal",
+   "mode_label": "常规",
+   "patch": "16.20",
+   "path": "patches/16.21-pbe/normal",
+   "provisional": {
+    "augments": 38,
+    "base_patch": "16.20",
+    "base_snapshot_at": "2026-10-20T16:13:54+08:00",
+    "removed": 14,
+    "source": "测试服 16.21.828，10-16 17:35 – 10-21 20:13，29637 局"
+   },
+   "schema_version": 1,
+   "snapshot_at": "2026-10-21T20:28:30+08:00",
+   "window": {
+    "end_exclusive": "2026-10-20T15:00:00+08:00",
+    "periods": null,
+    "start": "2026-10-09T08:14:00+08:00",
+    "time_field": "对局创建时间（北京时间）"
+   }
+  },
+  {
+   "bands": true,
+   "files": {
+    "augments.json": {
+     "sha256": "2bd78c6b54acc00dfd643898bcf8b508cdb89817403a0c4d512e90be795b3539",
+     "size": 13256
+    },
+    "bands/casual/hero_augments.json": {
+     "sha256": "932f980c0739ad28f6b8d766f11641c946ef68099ed92709cc5bd99872b82640",
+     "size": 2171964
+    },
+    "bands/casual/heroes.json": {
+     "sha256": "756c26e62f0a8bcfefc0017fd6a171dfeb91e9c06957a1a80cd90d103cbddac2",
+     "size": 28214
+    },
+    "bands/high/hero_augments.json": {
+     "sha256": "4cd6851f521dfb8d006ea6e8a5daf2dc5cb585ecf41153a862a430bbe7534ddf",
+     "size": 2124073
+    },
+    "bands/high/heroes.json": {
+     "sha256": "b46abc763416553675f6246c69f2dc69559567cde02196caa6404aadb3856d83",
+     "size": 27931
+    },
+    "bands/mid/hero_augments.json": {
+     "sha256": "460d6204a43632354eb00155110d02a730f7fe69f24d19020767b035ee714343",
+     "size": 2163072
+    },
+    "bands/mid/heroes.json": {
+     "sha256": "c96bcb55f2642bd8b973b52ed9f792964d774fd1300af8dc22bd83ac5873d5a0",
+     "size": 28178
+    },
+    "bands/top/hero_augments.json": {
+     "sha256": "4cd6851f521dfb8d006ea6e8a5daf2dc5cb585ecf41153a862a430bbe7534ddf",
+     "size": 2124073
+    },
+    "bands/top/heroes.json": {
+     "sha256": "b46abc763416553675f6246c69f2dc69559567cde02196caa6404aadb3856d83",
+     "size": 27931
+    },
+    "hero_augments.json": {
+     "sha256": "3a7896c0dbe4dbfcf81c3808404e59e6033aa7798945015b913493d136057d74",
+     "size": 2184437
+    },
+    "heroes.json": {
+     "sha256": "1e39be7d1a0c1650db8e358c5530fce56ca46a37c1ccc8b36f47c98a20ed18f0",
+     "size": 28332
+    },
+    "meta.json": {
+     "sha256": "66a3fa43affe618a2c269a7afc5fe5b7a23da09a7c03d71094a62cdb952f9f40",
+     "size": 5385
+    }
+   },
+   "label": "16.20 版本 · 常规",
+   "matches": 50570166,
+   "matches_detail": {
+    "collected": 52538428,
+    "excluded": 1968262,
+    "valid": 50570166,
+    "validity_rule": "对局时长不少于 4 分钟（240 秒）、10 名玩家齐全且正好 5 胜 5 负、正常结束（GameComplete）；重开、提前解散、数据不全的对局不计"
+   },
+   "mode": "normal",
+   "mode_label": "常规",
+   "mode_rule": "常规规则。",
+   "notes": [
+    "分段只分三档：娱乐、中分、前 5%。前 5% 是区内显示分 2400 分以上的玩家，bands/high 和 bands/top 内容相同（原来的顶尖分段样本太少，单个英雄×海克斯常只有几局，10-20 起合并）。"
+   ],
+   "patch": "16.20",
+   "path": "patches/16.20/normal",
+   "regions": [
+    "联盟二区",
+    "艾欧尼亚",
+    "联盟一区",
+    "联盟三区",
+    "联盟四区",
+    "黑色玫瑰",
+    "联盟五区"
+   ],
+   "schema_version": 1,
+   "snapshot_at": "2026-10-20T16:13:54+08:00",
+   "window": {
+    "end_exclusive": "2026-10-20T15:00:00+08:00",
+    "periods": null,
+    "start": "2026-10-09T08:14:00+08:00",
+    "time_field": "对局创建时间（北京时间）"
+   }
+  },
+  {
+   "bands": false,
+   "files": {
+    "augments.json": {
+     "sha256": "4183fe222610017ae6e2e3b44c4a549a719337fd04227128800283d3c31c4075",
+     "size": 13321
+    },
+    "hero_augments.json": {
+     "sha256": "1ca15455e54ded8f9e3d903eb66cc59745ad9b97bee7c3c5395c4c443a192b59",
+     "size": 2182833
+    },
+    "heroes.json": {
+     "sha256": "a78c16eb82a37c75db00564d4fdd3ae9059a305aaa5f969a7f9d3a0c534be3bf",
+     "size": 28185
+    },
+    "meta.json": {
+     "sha256": "3a310ed37bd0a9ca6b84219670da9b0fdb63b8826d0d7086c097f5dbea6bd569",
+     "size": 2265
+    }
+   },
+   "label": "16.19 版本 · 常规",
+   "matches": 20357328,
+   "matches_detail": {
+    "collected": 21169462,
+    "excluded": 812134,
+    "valid": 20357328,
+    "validity_rule": "对局时长不少于 4 分钟（240 秒）、10 名玩家齐全且正好 5 胜 5 负、正常结束（GameComplete）；重开、提前解散、数据不全的对局不计"
+   },
+   "mode": "normal",
+   "mode_label": "常规",
+   "mode_rule": "常规规则（国庆活动开始前的对局）。",
+   "notes": [],
+   "patch": "16.19",
+   "path": "patches/16.19/normal",
+   "regions": [
+    "联盟二区",
+    "艾欧尼亚",
+    "联盟一区",
+    "联盟三区",
+    "联盟四区",
+    "联盟五区"
+   ],
+   "schema_version": 1,
+   "snapshot_at": "2026-10-08T20:56:19+08:00",
+   "window": {
+    "end_exclusive": "2026-09-30T15:00:00+08:00",
+    "periods": null,
+    "start": "2026-09-23T07:33:39+08:00",
+    "time_field": "对局创建时间（北京时间）"
+   }
+  },
+  {
+   "bands": false,
+   "files": {
+    "augments.json": {
+     "sha256": "4183fe222610017ae6e2e3b44c4a549a719337fd04227128800283d3c31c4075",
+     "size": 13321
+    },
+    "hero_augments.json": {
+     "sha256": "cb6f5b662e3c419b2615b6a67b7facc2e62fd144f89f939c18416370bbc934df",
+     "size": 2155718
+    },
+    "heroes.json": {
+     "sha256": "87c5ddb0a511b22c5c352d8a05c12373214ed7cdcb68dab62122b54875cd77fe",
+     "size": 28003
+    },
+    "meta.json": {
+     "sha256": "f794a05d382ba52498a1d2a904c0902d4753950b8427e034398f4d6bd0ee4638",
+     "size": 2761
+    }
+   },
+   "label": "16.19 版本 · 活动：首次必棱彩",
+   "matches": 7023345,
+   "matches_detail": {
+    "collected": 7265353,
+    "excluded": 242008,
+    "valid": 7023345,
+    "validity_rule": "对局时长不少于 4 分钟（240 秒）、10 名玩家齐全且正好 5 胜 5 负、正常结束（GameComplete）；重开、提前解散、数据不全的对局不计"
+   },
+   "mode": "first-prismatic",
+   "mode_label": "活动：首次必棱彩",
+   "mode_rule": "国庆活动期间，每局第一次海克斯三选一必定是棱彩。两段活动期合计，中间的金色刷新期不计。",
+   "notes": [
+    "快照时（2026-10-07 15:36）统计时间段还没结束，只包含截至快照时的对局。"
+   ],
+   "patch": "16.19",
+   "path": "patches/16.19/first-prismatic",
+   "regions": [
+    "联盟二区",
+    "艾欧尼亚",
+    "联盟一区",
+    "联盟三区",
+    "联盟四区",
+    "联盟五区"
+   ],
+   "schema_version": 1,
+   "snapshot_at": "2026-10-07T15:36:11+08:00",
+   "window": {
+    "end_exclusive": "2026-10-08T15:00:00+08:00",
+    "periods": [
+     {
+      "end_exclusive": "2026-10-03T15:00:00+08:00",
+      "start": "2026-09-30T15:30:00+08:00",
+      "valid_matches": 6789267
+     },
+     {
+      "end_exclusive": "2026-10-08T15:00:00+08:00",
+      "start": "2026-10-06T15:30:00+08:00",
+      "valid_matches": 234078
+     }
+    ],
+    "start": "2026-09-30T15:30:00+08:00",
+    "time_field": "对局创建时间（北京时间）"
+   }
+  }
+ ],
+ "latest": "patches/16.23/normal",
+ "latest_seq": 24,
+ "schema_version": 1
+}

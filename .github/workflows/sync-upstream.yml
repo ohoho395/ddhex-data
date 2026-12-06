@@ -1,0 +1,44 @@
+name: Sync Upstream Data (czgreat/aramhex-data)
+
+on:
+  schedule:
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-upstream-data
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout mirror repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Clone upstream czgreat/aramhex-data
+        run: |
+          rm -rf /tmp/upstream
+          git clone --depth 1 --branch main https://github.com/czgreat/aramhex-data.git /tmp/upstream
+
+      - name: Sync files while preserving mirror workflow
+        run: |
+          rsync -a --delete --exclude='.git' --exclude='.github' /tmp/upstream/ ./
+
+      - name: Commit and push if updated
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          UPSTREAM_SHA=$(git -C /tmp/upstream rev-parse --short HEAD)
+          git add -A
+          git commit -m "Sync upstream data (${UPSTREAM_SHA})"
+          git push origin main
