@@ -30,6 +30,10 @@ jobs:
         run: |
           rsync -a --delete --exclude='.git' --exclude='.github' /tmp/upstream/ ./
 
+      - name: Build and verify .pack.xz bundle
+        run: |
+          python3 .github/scripts/build_pack.py
+
       - name: Commit and push if updated
         run: |
           if [ -z "$(git status --porcelain)" ]; then
